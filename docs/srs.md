@@ -112,11 +112,11 @@
 >
 > Por baixo do diagrama, explique as decisões de modelação menos óbvias e as alternativas que consideraram.
 
+![alt text](modelodominio.svg)
 **Decisões de modelação**
 
 
 **Dicionário de conceitos**
-
 
 ---
 
